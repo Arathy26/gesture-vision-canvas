@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gesture Canvas · Placement studio</title><link rel="stylesheet" href="style.css">
+<header><b><i>✣</i> Gesture Canvas</b><span>VISION LAB</span></header>
+<main><section class="intro"><div><small>INTERACTION STUDY</small><h1>Placement studio</h1><p>Move each shape into its matching outline.</p></div><button id="restart">Restart trial ↻</button></section>
+<div class="layout"><section class="panel"><div class="bar"><b>Interaction canvas</b><span id="mode">Pointer input</span></div>
+<div id="board" aria-label="Shape placement board"></div>
+<div class="foot" id="feedback" role="status">Drag a shape to begin the timer.</div></section>
+<aside><small>INPUT CONTROL</small><h2>Hand tracking</h2><video muted autoplay playsinline hidden></video><p id="hint">Point with your index finger. Pinch your thumb and index finger to grab, then open to release.</p><button id="camera">Enable camera</button><p class="note">Frames are processed on this device.</p><hr><small>TRIAL RESULTS</small><dl><dt>Placed</dt><dd id="placed">0 / 3</dd><dt>Elapsed</dt><dd id="elapsed">0.0 s</dd><dt>Missed drops</dt><dd id="miss">0</dd></dl><button id="save" disabled>Download trial CSV ↓</button></aside></div></main><script type="module" src="app.js"></script></html>

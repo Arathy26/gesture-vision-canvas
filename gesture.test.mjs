@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {nextPinch,pinchRatio} from './gesture.mjs';
+assert.equal(nextPinch(false,.29),true);
+assert.equal(nextPinch(false,.38),false);
+assert.equal(nextPinch(true,.38),true);
+assert.equal(nextPinch(true,.50),false);
+const h=Array.from({length:21},()=>({x:0,y:0}));
+h[8].y=.1; h[17].x=.25;
+assert.equal(pinchRatio(h,640,480),.3);
+assert.equal(pinchRatio(h,1280,960),.3);
+console.log('Pinch thresholds and scale invariance passed.');
